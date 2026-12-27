@@ -1,0 +1,9 @@
+[remap]
+importer="scene"
+type="PackedScene"
+
+[params]
+meshes/generate_lods=false
+meshes/create_shadow_meshes=false
+meshes/force_disable_compression=true
+gltf/embedded_image_handling=3

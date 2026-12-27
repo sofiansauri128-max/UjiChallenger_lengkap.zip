@@ -1,0 +1,11 @@
+Saya melanjutkan proyek UjiChallenger (mobil Dodge Challenger dari file GTA V di Godot 4.8).
+Saya lampirkan PAKET_AKUN_BARU.zip.
+
+1. Ekstrak, baca CATATAN_LANJUTAN.md, lalu jalankan sh alat/buat_model.sh.
+2. Lanjutkan bagian "Belum selesai", mulai dari usulan nomor 1 sampai 4.
+
+Aturan:
+- Jawab singkat dalam bahasa Indonesia yang sederhana.
+- Jangan ubah file di folder asli/.
+- Uji dengan Godot 4.8 dari GitHub. Kalau tidak bisa, katakan terus terang kode belum diuji.
+- Kirim hanya file yang berubah dalam satu ZIP kecil.
