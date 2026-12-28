@@ -1,0 +1,13 @@
+Saya melanjutkan proyek UjiChallenger (Dodge Challenger, Godot 4.8).
+Saya lampirkan PAKET_AKUN_BARU.zip dan UjiChallenger_fisika.zip.
+
+1. Ekstrak PAKET_AKUN_BARU.zip, lalu timpa dengan isi UjiChallenger_fisika.zip.
+2. Baca CATATAN_LANJUTAN.md dan skill/ (caveman), jalankan sh alat/buat_model.sh.
+3. Lanjutkan: tunggu hasil uji HP tahap 1-6. Minta konfirmasi tiap tahap.
+
+Aturan:
+- Jawab singkat dalam bahasa Indonesia sederhana, hemat token.
+- Tidak boleh ada bagian mobil saling tembus; benturan harus benar-benar menyentuh.
+- Jangan ubah folder asli/.
+- Uji dengan Godot 4.8 dari GitHub. Kalau tidak bisa, katakan terus terang.
+- Kirim file yang berubah dalam ZIP kecil, sertakan file skill caveman dan prompt baru.
